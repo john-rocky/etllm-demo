@@ -1,3 +1,6 @@
+> **Moved.** This repository is archived. The code now lives in
+> [john-rocky/executorch-samples/etllm-demo](https://github.com/john-rocky/executorch-samples/tree/main/etllm-demo) (2026-09-08).
+
 # etllm-demo
 
 A chat app over an ExecuTorch LLM, kept to the three things that decide whether it works.
